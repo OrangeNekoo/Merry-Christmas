@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+*.local
+*.log
+.env*
+*.private*
+*.backup*
+.build/
+album.json
